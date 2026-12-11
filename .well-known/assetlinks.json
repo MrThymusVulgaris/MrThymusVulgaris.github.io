@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.tafelsoefenen.app",
+    "sha256_cert_fingerprints": [
+      "8B:2B:46:2C:12:71:E8:39:EF:A0:AF:6D:F6:ED:E6:E7:CE:FD:BA:1C:15:79:EC:E6:41:CA:4C:F5:63:53:DC:3F"
+    ]
+  }
+}]
